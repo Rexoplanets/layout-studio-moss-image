@@ -264,6 +264,12 @@ If you find this tool useful, feel free to toss me some Buzz on Civitai: [Civita
 
 ## Changelog
 
+### Version 1.2.0
+
+*30 November 2026*
+
+- Bounding boxes are now restricted to the canvas boundaries in order to prevent undesirable layout anomalies when generating. Thanks to Discord user **Putan** for pointing it out.
+
 ### Version 1.1.1
 
 *22 November 2026*
