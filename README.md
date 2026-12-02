@@ -1,6 +1,8 @@
 # The Layout Studio for MOSS-Image
 
-Take the guesswork out of creating bounding-box layouts for [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image/tree/main) with this free, open-source, browser-based, cross-platform, locally hosted (and therefore *private!*) visual spatial-precision layout editor designed specifically to generate reliable JSON bbox prompts for MOSS-Image for use with any AI-image generator.
+MOSS-Image layouts made easy: a drag-and-drop visual interface for 'drawing' bbox prompts, exported in a perfect JSON format to use with your favorite AI-image generator running MOSS-Image. Works in any modern web browser, on any OS.
+
+Take the guesswork out of creating bounding-box layouts for [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image/tree/main) with this free, open-source, browser-based, cross-platform, locally hosted (and therefore *private!*) visual spatial-precision layout editor designed specifically to generate reliable JSON bbox prompts for MOSS-Image.
 
 NOTE: This is the original standalone web app. For the custom node for ComfyUI version, [click here](https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node).
 
@@ -240,7 +242,7 @@ README.md                             Project documentation & feature guides
 
 ## Feedback & support
 
-Encountered a bug or have a feature request? [Report an issue here on GitHub](https://github.com/Rexoplanets/layout-studio-moss-image/issues). If you don't have a GitHub account, leave a comment on the Civitai article : [Civitai.red](https://civitai.red/articles/38547/moss-image-layouts-made-easy-with-the-free-layout-studio-app) / [Civitai.com](https://civitai.com/articles/38547/moss-image-layouts-made-easy-with-the-free-layout-studio-app).
+Encountered a bug or have a feature request? [Report an issue here on GitHub](https://github.com/Rexoplanets/layout-studio-moss-image/issues). If you don't have a GitHub account, leave a comment on the Civitai page : [Civitai.red](https://civitai.red/models/3051607/the-layout-studio-for-moss-image-comfyui-node-and-standalone-app-for-drawing-bbox-prompts?modelVersionId=3497347) / [Civitai.com](https://civitai.com/models/3051607/the-layout-studio-for-moss-image-comfyui-node-and-standalone-app-for-drawing-bbox-prompts?modelVersionId=3497347).
 
 ---
 
